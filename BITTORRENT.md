@@ -12,6 +12,11 @@
 - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/56239a6a-0099-4edf-9a8f-3c54309ff778)
 
 - **(a)** Give a detailed study about the working of BitTorrent in your downloading scenario. 
+  - Seeder: A user who has a complete copy of the file and is actively sharing it.
+  - Leecher: A user who is in the process of downloading the file.
+  - Torrent File: A small file with metadata about the file you want to download.
+  - Tracker: A server that helps peers (downloaders and seeders) find each other.
+  - Pieces: The file is divided into small pieces, usually ranging from 256KB to 2MB.
 - **(b)** Working of BitTorrent.
 - **(c)** Protocol Level Analysis.
 - **(d)** Tracker’s status.
