@@ -11,12 +11,12 @@
 ### Stop the capture and document the answers to the following questions:
 - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/56239a6a-0099-4edf-9a8f-3c54309ff778)
 
-**(a)** Give a detailed study about the working of BitTorrent in your downloading scenario. 
-**(b)** Working of BitTorrent.
-**(c)** Protocol Level Analysis.
-**(d)** Tracker’s status.
-**(e)** DHT status
-**(f)** Identify other peers involved in the communication.
-**(g)** Try to identify the name of the file downloaded.
+- **(a)** Give a detailed study about the working of BitTorrent in your downloading scenario. 
+- **(b)** Working of BitTorrent.
+- **(c)** Protocol Level Analysis.
+- **(d)** Tracker’s status.
+- **(e)** DHT status
+- **(f)** Identify other peers involved in the communication.
+- **(g)** Try to identify the name of the file downloaded.
 
 
