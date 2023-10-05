@@ -1,14 +1,14 @@
 # BITTORRENT LAB EXPERIMENT
-### Download the BitTorrent software from the given link https://www.bittorrent.com/. 
-### Then download any one Torrent file and then save it on your device. 
-### Open Wireshark in the background by choosing the appropriate interface.
+### **1)** Download the BitTorrent software from the given link https://www.bittorrent.com/. 
+### **2)** Then download any one Torrent file and then save it on your device. 
+### **3)** Open Wireshark in the background by choosing the appropriate interface.
 - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/1e121328-b3dd-4b2e-876b-7ae3168119ec)
 
-### Then open your torrent file and start the download at least 20%.
+### **4)** Then open your torrent file and start the download at least 20%.
 - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/ce542dcb-92d9-4ecd-bf6f-bd7d82c98122)
 - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/9968c24b-5300-473a-97ff-e598666ac543)
 
-### Stop the capture and document the answers to the following questions:
+### **5)**Stop the capture and document the answers to the following questions:
 - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/56239a6a-0099-4edf-9a8f-3c54309ff778)
 
 - **(a)** Give a detailed study about the working of BitTorrent in your downloading scenario. 
