@@ -64,7 +64,9 @@
   - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/54564f42-96bf-41df-9838-d7fb916b9b24)
 
 - **(g)** Try to identify the name of the file downloaded.
-  - 
+  - File Name : **BIG BUCK BUNNY**
+  - ![image](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/ba7fe8ae-3d26-4291-b83f-b2db2d242126)
+
 
 ### **5)** Export the 20% of data you have captured as traffic in Wireshark while downloading files in Torrent.
   - Select the required packets and click on **FILES > EXPORT SPECIFIED PACKETS > GIVE THE REQUIRED DETAILS > EXPORT**
@@ -84,6 +86,9 @@
   - Download phase traffic is characterized by a higher download rate compared to upload rate.
 
 - **In Wireshark :**
+![Screenshot (447)](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/afb65f00-6fdf-4bd5-ac21-2e20b7f31f87)
+![Screenshot (452)](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/74d9df6e-400f-4a49-83f5-0c02493f2e9d)
+
   - We can observe a **significant amount of incoming traffic**, representing data being received by the client.
   - Mixed packet data like Requests for data (piece requests), responses (piece transfers), and handshake packets for establishing connections with other peers.
   - Captures packets related to establishing connections, request packets, and response packets that contain the pieces of the file being downloaded.
@@ -91,12 +96,15 @@
 
 **(b)** Seeding Phase:
 ![Screenshot (438)](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/4f3e6641-f759-42cd-9ab6-c0c325f6b7dc)
+
   - During the seeding phase, BitTorrent client primarily acts as a seeder, actively sharing the complete file with other peers in the swarm.
   - Network traffic in the seeding phase primarily consists of the client uploading pieces of the file to other peers.
   - The Client is primarily producing data (uploading) to share with other peers in this phase.
   - Seeding phase traffic is characterized by a higher upload rate compared to download rate.
 
 - **In Wireshark :**
+![Screenshot (452)](https://github.com/NANDITHA90/IP-LAB-8/assets/85455463/3c317e3d-c21c-4d5f-b156-5686fe4bb0b0)
+
   - We can observe a significant amount of outgoing traffic, representing data being sent by the client.
   - The types of packets captured by Wireshark change. 
   - The client will send out piece transfer packets to other peers, as well as keep-alive and status update packets to maintain connections.
